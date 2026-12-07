@@ -77,6 +77,3 @@ python SCRIPTS/01_prepare_dataset.py --verify-only --cache-dir DATA/original/cac
 
 This check independently reconstructs selection, order, labels, splits, original hashes, and rejections, then compares them with the published manifest and rejection log. The final subset has 4,400 images; a fresh acquisition need not include the 307 unused originals retained from earlier downloads.
 
-## CS3 submission packet
-
-Submit the GitHub repository link through Canvas. For the physical submission, use a manila folder: paperclip the hook to the left front with the student rubric behind it, and attach printed copies of the two readings listed in [SUPPLEMENTAL_MATERIALS/REFERENCES.md](SUPPLEMENTAL_MATERIALS/REFERENCES.md) on the right. Follow Canvas for the physical drop-off details.
