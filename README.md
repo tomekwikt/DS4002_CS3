@@ -2,6 +2,10 @@
 
 This project measures how a ResNet-50 classifier trained on Stable Diffusion 1.4/1.5 images distinguishes real and AI-generated images, including held-out Midjourney images and JPEG recompression tests.
 
+## Start the case study
+
+This case study is designed for a second-year UVA student with introductory Python and statistics experience. Read the [one-page hook](Hook.pdf), then the [student rubric](Rubric.pdf) for the task, deliverables, and success criteria. Begin with the [supplemental readings and references](SUPPLEMENTAL_MATERIALS/REFERENCES.md), and use the workflow below to develop and evaluate your detector. The existing results in `OUTPUT/` are reference results; distinguish them from results you generate yourself.
+
 ## Software and platform
 
 The data preparation workflow uses Python 3.11 on Windows. Scripts resolve paths relative to the repository and can also run in Linux or Google Colab. Install dependencies from `DATA/cleaned/requirements.txt`: Pillow, requests, pandas, NumPy, matplotlib, PyTorch, torchvision, and scikit-learn. A GPU is useful for modeling; CPU execution is supported. Model initialization downloads ImageNet weights when they are not already cached.
@@ -11,6 +15,9 @@ The data preparation workflow uses Python 3.11 on Windows. Scripts resolve paths
 ```text
 DS4002_Project3/
   README.md
+  Hook.pdf                       # scenario and mission
+  Rubric.pdf                     # student task and success criteria
+  SUPPLEMENTAL_MATERIALS/         # references and two readings for the printed packet
   SCRIPTS/
     01_prepare_dataset.py          # acquire, select, filter, and assign raw images
     02_explore_data.py             # validate originals and generate exploratory plots
@@ -35,8 +42,8 @@ See [DATA/README.md](DATA/README.md) for the detailed data inventory and [source
 Clone the repository, open a terminal in its root, and install dependencies:
 
 ```text
-git clone https://github.com/msoly25/DS4002_Project3.git
-cd DS4002_Project3
+git clone https://github.com/tomekwikt/DS4002_CS3.git
+cd DS4002_CS3
 python -m pip install -r DATA/cleaned/requirements.txt
 ```
 
@@ -69,3 +76,7 @@ python SCRIPTS/01_prepare_dataset.py --verify-only --cache-dir DATA/original/cac
 ```
 
 This check independently reconstructs selection, order, labels, splits, original hashes, and rejections, then compares them with the published manifest and rejection log. The final subset has 4,400 images; a fresh acquisition need not include the 307 unused originals retained from earlier downloads.
+
+## CS3 submission packet
+
+Submit the GitHub repository link through Canvas. For the physical submission, use a manila folder: paperclip the hook to the left front with the student rubric behind it, and attach printed copies of the two readings listed in [SUPPLEMENTAL_MATERIALS/REFERENCES.md](SUPPLEMENTAL_MATERIALS/REFERENCES.md) on the right. Follow Canvas for the physical drop-off details.

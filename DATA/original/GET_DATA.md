@@ -5,7 +5,7 @@ Both image folders are included as regular Git files: 4,707 unchanged original i
 ## Download from this repository
 
 ```text
-git clone https://github.com/msoly25/DS4002_Project3.git
+git clone https://github.com/tomekwikt/DS4002_CS3.git
 ```
 
 Open the cloned folder in VS Code to view the images. No Git LFS setup is needed. The full collection contains approximately 1.91 GiB of image data, plus additional disk space for Git history. For an existing clone, run `git pull` to retrieve the committed images.
